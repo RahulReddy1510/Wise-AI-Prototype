@@ -1,0 +1,29 @@
+{
+  "type": "session_complete",
+  "final": {
+    "startSec": 0,
+    "endSec": 60,
+    "hr": 72.8,
+    "rr": 14.6,
+    "confidence": 0.81,
+    "samples": 247
+  },
+  "chunk": {
+    "startSec": 55,
+    "endSec": 60,
+    "hr": 73.1,
+    "rr": 14.2,
+    "confidence": 0.84,
+    "samples": 25
+  },
+  "metrics": {
+    "elapsedSec": 60,
+    "framesProcessed": 300,
+    "skippedFrames": 12,
+    "effectiveFps": 5,
+    "avgLatencyMs": 88.3,
+    "p95LatencyMs": 142.1,
+    "avgFrameProcessingMs": 14.8,
+    "p95FrameProcessingMs": 28.4
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "near-realtime-rppg-integration",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Production-style near real-time rPPG prototype with React, WebRTC, Node, Express, and Wise-compatible vitals integration.",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace server\" \"npm run dev --workspace client\"",
+    "build": "npm run build --workspace client",
+    "start": "npm run start --workspace server",
+    "lint": "eslint client/src server/src --ext .js,.jsx",
+    "format": "prettier --write \"**/*.{js,jsx,css,md,json}\""
+  },
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "eslint": "^9.17.0",
+    "prettier": "^3.4.2"
+  }
+}
